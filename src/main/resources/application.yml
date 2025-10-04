@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: UberServiceDiscovery   # The name of this service (Eureka Server itself)
+
+server:
+  port: 8761                     # Eureka server runs on port 8761 by convention
+
+eureka:
+  instance:
+    hostname: my-registry        # Logical hostname of Eureka server
+  client:
+    register-with-eureka: false  # This server will NOT register itself
+    fetch-registry: false        # This server will NOT fetch registry (it IS the registry)
